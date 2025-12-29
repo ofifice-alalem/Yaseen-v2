@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ياسين - حلول مالية ذكية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a'
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706'
+                        }
+                    },
+                    fontFamily: {
+                        'arabic': ['Tajawal', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="absolute top-0 w-full z-10 pt-10 py-6 border-b border-white border-opacity-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold">
+                    <span class="text-gold-500">يا</span><span class="text-primary-600">سين</span>
+                </div>
+                <div class="flex items-center space-x-8 space-x-reverse">
+                    <a href="#home"
+                        class="text-white font-medium text-lg nav-link relative hover:text-gold-400">الرئيسية</a>
+                    <a href="#about" class="text-white font-medium text-lg nav-link relative hover:text-gold-400">من
+                        نحن</a>
+                    <a href="#services"
+                        class="text-white font-medium text-lg nav-link relative hover:text-gold-400">خدماتنا</a>
+                    <a href="#why-us" class="text-white font-medium text-lg nav-link relative hover:text-gold-400">لماذا
+                        نحن</a>
+                </div>
+                <a href="#contact" class="px-6 py-2 bg-primary-500 hover:bg-primary-600 text-white rounded-full font-medium transition-all">تواصل معنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative text-white pb-16 min-h-[110vh] flex items-center justify-center hero-section"
+        style="background-image: url('img/hero/hero.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center pt-32">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    حلول مالية ذكية… بثقة ومسؤولية
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed opacity-90">
+                    نقدّم حلولًا مالية رقمية واستشارية مصمّمة لدعم الأفراد والشركات في فهم
+                    وإدارة تعاملاتهم المالية بأسلوب عصري، آمن، ومتوافق مع أفضل الممارسات المهنية.
+                </p>
+                <p class="text-lg mb-10 opacity-80">
+                    نؤمن بأن المستقبل المالي يبدأ بالوضوح، وأن الثقة تُبنى من الالتزام والشفافية.
+                </p>
+                <button
+                    class="bg-gradient-to-r from-gold-500 to-primary-600 hover:from-gold-600 hover:to-primary-700 text-white rounded-lg text-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 relative z-10"
+                    style="padding: 10px 30px;">
+                    اكتشف خدماتنا
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About and Why Choose Us Section -->
+    <section class="py-24 relative overflow-hidden" style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);">
+        <!-- Sudo Elements - Dot Pattern -->
+        <div class="absolute inset-0 pointer-events-none">
+            <!-- Top Left Grid -->
+            <div class="absolute top-20 left-20 grid grid-cols-3 gap-4">
+                <div class="w-2 h-2 bg-blue-300/40 rounded-full animate-pulse"></div>
+                <div class="w-2 h-2 bg-purple-300/40 rounded-full animate-pulse delay-200"></div>
+                <div class="w-2 h-2 bg-indigo-300/40 rounded-full animate-pulse delay-400"></div>
+                <div class="w-2 h-2 bg-cyan-300/40 rounded-full animate-pulse delay-600"></div>
+                <div class="w-2 h-2 bg-blue-300/40 rounded-full animate-pulse delay-800"></div>
+                <div class="w-2 h-2 bg-purple-300/40 rounded-full animate-pulse delay-1000"></div>
+                <div class="w-2 h-2 bg-indigo-300/40 rounded-full animate-pulse delay-1200"></div>
+                <div class="w-2 h-2 bg-cyan-300/40 rounded-full animate-pulse delay-1400"></div>
+                <div class="w-2 h-2 bg-blue-300/40 rounded-full animate-pulse delay-1600"></div>
+            </div>
+            <!-- Bottom Right Grid -->
+            <div class="absolute bottom-20 right-20 grid grid-cols-3 gap-4">
+                <div class="w-2 h-2 bg-pink-300/40 rounded-full animate-pulse"></div>
+                <div class="w-2 h-2 bg-rose-300/40 rounded-full animate-pulse delay-200"></div>
+                <div class="w-2 h-2 bg-orange-300/40 rounded-full animate-pulse delay-400"></div>
+                <div class="w-2 h-2 bg-amber-300/40 rounded-full animate-pulse delay-600"></div>
+                <div class="w-2 h-2 bg-pink-300/40 rounded-full animate-pulse delay-800"></div>
+                <div class="w-2 h-2 bg-rose-300/40 rounded-full animate-pulse delay-1000"></div>
+                <div class="w-2 h-2 bg-orange-300/40 rounded-full animate-pulse delay-1200"></div>
+                <div class="w-2 h-2 bg-amber-300/40 rounded-full animate-pulse delay-1400"></div>
+                <div class="w-2 h-2 bg-pink-300/40 rounded-full animate-pulse delay-1600"></div>
+            </div>
+        </div>
+        <!-- About Section -->
+        <div id="about" class="mb-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative about-images">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="img/about/about-2.jpg" class="rounded-3xl shadow-2xl mt-24 about-img-1" alt="Office">
+                            <img src="img/about/about-1.jpg" class="rounded-3xl shadow-2xl about-img-2" alt="Team">
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <span class="text-primary-600 font-bold tracking-widest uppercase text-sm about-badge">مرحباً بكم</span>
+                        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mt-4 mb-6 leading-snug about-title">
+                            أفضل الاستراتيجيات لتحقيق <span class="text-primary-600">أعمال مستدامة</span>
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-8 leading-relaxed about-text">
+                            نحن متخصصون في مساعدة الشركات الصغيرة على النمو من خلال تقديم إرشادات الخبراء في التخطيط التجاري واستراتيجية النمو.
+                        </p>
+                        
+                        <!-- Experience Stats -->
+                        <div class="flex items-start gap-8 mb-8 stats-container">
+                            <div class="flex-shrink-0 stats-number">
+                                <div class="text-7xl font-bold text-gold-500 mb-2 leading-none relative">
+                                    <span class="bg-gradient-to-r from-gold-400 to-gold-600 bg-clip-text text-transparent drop-shadow-lg counter" data-target="25">0</span><span class="text-5xl bg-gradient-to-r from-gold-400 to-gold-600 bg-clip-text text-transparent">+</span>
+                                    <div class="absolute -top-2 -right-2 w-4 h-4 bg-gold-400 rounded-full animate-pulse opacity-60"></div>
+                                </div>
+                                <div class="text-sm text-gray-600 font-medium bg-gray-100 px-3 py-1 rounded-full text-center shadow-sm">سنوات من الخبرة العملية</div>
+                            </div>
+                            <div class="flex-1 pt-2 stats-text">
+                                <p class="text-gray-600 mb-6 leading-relaxed">
+                                    نساعد الشركات الصغيرة والمتنامية على تقليل انبعاثات الكربون، وتعزيز المصداقية، والمضي قدماً بثقة.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Mission and Vision -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 relative">
+                            <div class="pr-4">
+                                <h3 class="font-bold text-xl text-gray-900 mb-2">رسالتنا</h3>
+                                <p class="text-gray-600 text-sm">تقديم خدمات مالية مساندة وحلول رقمية مبتكرة تساعد على تبسيط المفاهيم المالية، ودعم التحول الرقمي، وبناء علاقات طويلة الأمد قائمة على الثقة والمصداقية.</p>
+                            </div>
+                            <div class="pr-4">
+                                <h3 class="font-bold text-xl text-gray-900 mb-2">رؤيتنا</h3>
+                                <p class="text-gray-600 text-sm">أن نكون من الجهات الرائدة في تطوير الحلول المالية الرقمية، والمساهمة في بناء بيئة مالية أكثر وعيًا وتنظيمًا في ليبيا.</p>
+                            </div>
+                            <div class="absolute left-1/2 top-0 bottom-0 w-1 transform -translate-x-1/2 hidden md:block" style="background-color: rgb(245 158 11);"></div>
+                        </div>
+                        
+                        <button class="bg-gray-900 text-white px-8 py-4 rounded-xl hover:bg-black transition-all shadow-lg">اكتشف المزيد</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Us -->
+        <div id="why-us">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row-reverse gap-12 items-center">
+                    <!-- Image Section -->
+                    <div class="order-2 lg:order-1 w-full lg:w-[35%] why-us-image-container">
+                        <img src="img/why-us/service-left-img.png" alt="خدماتنا" class="w-full h-auto">
+                    </div>
+
+                    <!-- Content Section -->
+                    <div class="order-1 lg:order-2 w-full lg:w-[65%]">
+                        <div class="mb-4">
+                            <span
+                                class="bg-gray-100 text-gray-600 px-3 py-1 rounded-md font-semibold text-xs uppercase tracking-wide">لماذا
+                                تختارنا؟</span>
+                        </div>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-8 leading-tight">
+                            لماذا تختارنا كمستشار مالي؟
+                        </h2>
+
+                    <!-- Services Grid -->
+                    <div class="grid md:grid-cols-2 gap-6 mb-6 services-grid">
+                        <!-- Service 1 -->
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow service-card" style="background-color: rgb(245 245 245 / 44%);">
+                            <div class="flex items-center gap-3 mb-3 service-card-header">
+                                <div class="service-icon-container flex-shrink-0">
+                                    <svg class="w-8 h-8 text-gold-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900">نمو الأعمال</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                تعظيم فوائدك الضريبية من خلال التخطيط الاستباقي وخدمات الإيداع الخالية من المتاعب.
+                            </p>
+                        </div>
+
+                        <!-- Service 2 -->
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow" style="background-color: rgb(245 245 245 / 44%);">
+                            <div class="flex items-center gap-3 mb-3 service-card-header">
+                                <div class="service-icon-container flex-shrink-0">
+                                    <svg class="w-8 h-8 text-gold-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900">الأسواق المالية</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                ابق منظمًا وركز على النمو بينما نتعامل مع سجلاتك المالية اليومية.
+                            </p>
+                        </div>
+
+                        <!-- Service 3 -->
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow" style="background-color: rgb(245 245 245 / 44%);">
+                            <div class="flex items-center gap-3 mb-3 service-card-header">
+                                <div class="service-icon-container flex-shrink-0">
+                                    <svg class="w-8 h-8 text-gold-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900">تخطيط الأعمال</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                تعظيم فوائدك الضريبية من خلال التخطيط الاستباقي وخدمات الإيداع الخالية من المتاعب.
+                            </p>
+                        </div>
+
+                        <!-- Service 4 -->
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow" style="background-color: rgb(245 245 245 / 44%);">
+                            <div class="flex items-center gap-3 mb-3 service-card-header">
+                                <div class="service-icon-container flex-shrink-0">
+                                    <svg class="w-8 h-8 text-gold-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900">التخطيط المالي</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                نتخصص في مساعدة الشركات الصغيرة على الازدهار من خلال توفير.
+                            </p>
+                        </div>
+
+                        <!-- Service 5 -->
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow" style="background-color: rgb(245 245 245 / 44%);">
+                            <div class="flex items-center gap-3 mb-3 service-card-header">
+                                <div class="service-icon-container flex-shrink-0">
+                                    <svg class="w-8 h-8 text-gold-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900">تخطيط الضرائب</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                ابق منظمًا وركز على النمو بينما نتعامل مع.
+                            </p>
+                        </div>
+
+                        <!-- CTA Card -->
+                        <div class="bg-gray-900 p-6 rounded-xl text-white">
+                            <h3 class="text-lg font-bold mb-4">استكشف جميع خبراتنا التي نقدمها</h3>
+                            <button
+                                class="bg-white text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center gap-2 w-full justify-center">
+                                <span>عرض جميع الخدمات</span>
+                                <svg class="w-5 h-5 text-gold-500" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 19l-7-7 7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services and Compliance Section -->
+    <section id="services" class="py-32" style="background-image: radial-gradient(circle, #111827, #0c162c, #081330, #061034, #060b37, #060a36, #050834, #050733, #040a2d, #040b26, #050d1f, #080d17);">
+        <!-- Sudo Elements -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="sudo-element absolute top-0 left-0 w-32 h-32 bg-blue-500/20 rounded-full blur-xl animate-pulse"></div>
+            <div class="sudo-element absolute top-0 right-0 w-24 h-24 bg-purple-500/15 rounded-full blur-lg animate-bounce"></div>
+            <div class="sudo-element absolute bottom-0 left-0 w-28 h-28 bg-cyan-500/10 rounded-full blur-2xl animate-pulse delay-1000"></div>
+            <div class="sudo-element absolute bottom-0 right-0 w-20 h-20 bg-indigo-500/25 rounded-full blur-md animate-bounce delay-500"></div>
+        </div>
+        <!-- Services -->
+        <div class="relative overflow-hidden">
+            <div class="glow-spot top-[-10%] left-[-10%]"></div>
+            <div class="glow-spot bottom-[-10%] right-[-10%] opacity-50"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-white mb-4">خدماتنا</h2>
+                    <p class="text-xl text-slate-400 max-w-3xl mx-auto">
+                        نقدم مجموعة شاملة من الخدمات المالية المتخصصة والحلول الرقمية المبتكرة لتلبية احتياجاتكم وتحقيق أهدافكم المالية بأعلى معايير الجودة والمهنية
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="glass-card p-6 rounded-2xl group transition-all duration-300 transform hover:-translate-y-2 bg-gray-800/50 border border-white/10 animate-fade-in-up" style="animation-delay: 0.1s;">
+                        <img src="img/services/General financial consulting.jpg" alt="الاستشارات المالية العامة" class="w-full h-52 object-cover rounded-xl mb-6">
+                        <h3 class="text-xl font-bold text-white mb-4">الاستشارات المالية العامة</h3>
+                        <p class="text-slate-400 leading-relaxed">استشارات مالية شاملة لمساعدتكم في اتخاذ قرارات مالية مدروسة وتطوير استراتيجيات مالية فعالة</p>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl group transition-all duration-300 transform hover:-translate-y-2 bg-gray-800/50 border border-white/10 animate-fade-in-up" style="animation-delay: 0.3s;">
+                        <img src="img/services/payment solutions.jpg" alt="حلول الدفع الإلكتروني" class="w-full h-52 object-cover rounded-xl mb-6">
+                        <h3 class="text-xl font-bold text-white mb-4">حلول الدفع الإلكتروني</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm">أنظمة دفع إلكترونية حديثة وآمنة لتسهيل المعاملات المالية ودعم التجارة الإلكترونية</p>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-2xl group transition-all duration-300 transform hover:-translate-y-2 bg-gray-800/50 border border-white/10 animate-fade-in-up" style="animation-delay: 0.5s;">
+                        <img src="img/services/Technical support.jpg" alt="الدعم الفني" class="w-full h-52 object-cover rounded-xl mb-6">
+                        <h3 class="text-xl font-bold text-white mb-4">الدعم الفني للأنظمة المالية</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm">دعم فني متخصص وصيانة مستمرة للأنظمة المالية الرقمية مع فريق خبراء متاح 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Compliance -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20">
+            <div class="bg-gradient-to-br from-gray-900/40 via-slate-900/35 to-black/30 backdrop-blur-xl rounded-3xl p-16 shadow-2xl" style="border: solid 2px #001d5c;">
+                <div class="text-center">
+                    <h2 class="text-4xl font-bold text-white mb-6 drop-shadow-lg">الالتزام والحوكمة</h2>
+                    <p class="text-xl text-gray-300 leading-relaxed mb-6 max-w-4xl mx-auto drop-shadow-md">
+                        نلتزم بتطبيق أفضل معايير الامتثال والحوكمة،
+                        ونعمل وفق القوانين واللوائح المعمول بها في دولة ليبيا.
+                    </p>
+                    <p class="text-lg text-gray-400 max-w-4xl mx-auto drop-shadow-sm">
+                        لا تقدم الشركة أي خدمات مصرفية أو مالية خاضعة للترخيص
+                        إلا بعد استيفاء المتطلبات القانونية والحصول على
+                        الموافقات الرسمية من الجهات المختصة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);">
+        <!-- Sudo Elements - Dot Pattern -->
+        <div class="absolute inset-0 pointer-events-none">
+            <!-- Top Left Grid -->
+            <div class="absolute top-20 left-20 grid grid-cols-3 gap-4">
+                <div class="w-2 h-2 bg-green-300/40 rounded-full animate-pulse"></div>
+                <div class="w-2 h-2 bg-teal-300/40 rounded-full animate-pulse delay-200"></div>
+                <div class="w-2 h-2 bg-emerald-300/40 rounded-full animate-pulse delay-400"></div>
+                <div class="w-2 h-2 bg-lime-300/40 rounded-full animate-pulse delay-600"></div>
+                <div class="w-2 h-2 bg-green-300/40 rounded-full animate-pulse delay-800"></div>
+                <div class="w-2 h-2 bg-teal-300/40 rounded-full animate-pulse delay-1000"></div>
+                <div class="w-2 h-2 bg-emerald-300/40 rounded-full animate-pulse delay-1200"></div>
+                <div class="w-2 h-2 bg-lime-300/40 rounded-full animate-pulse delay-1400"></div>
+                <div class="w-2 h-2 bg-green-300/40 rounded-full animate-pulse delay-1600"></div>
+            </div>
+            <!-- Bottom Right Grid -->
+            <div class="absolute bottom-20 right-20 grid grid-cols-3 gap-4">
+                <div class="w-2 h-2 bg-violet-300/40 rounded-full animate-pulse"></div>
+                <div class="w-2 h-2 bg-fuchsia-300/40 rounded-full animate-pulse delay-200"></div>
+                <div class="w-2 h-2 bg-purple-300/40 rounded-full animate-pulse delay-400"></div>
+                <div class="w-2 h-2 bg-indigo-300/40 rounded-full animate-pulse delay-600"></div>
+                <div class="w-2 h-2 bg-violet-300/40 rounded-full animate-pulse delay-800"></div>
+                <div class="w-2 h-2 bg-fuchsia-300/40 rounded-full animate-pulse delay-1000"></div>
+                <div class="w-2 h-2 bg-purple-300/40 rounded-full animate-pulse delay-1200"></div>
+                <div class="w-2 h-2 bg-indigo-300/40 rounded-full animate-pulse delay-1400"></div>
+                <div class="w-2 h-2 bg-violet-300/40 rounded-full animate-pulse delay-1600"></div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Header Section -->
+            <div class="flex items-center justify-between mb-16">
+                <!-- Text Content -->
+                <div class="flex-1">
+                    <h2 class="text-4xl font-bold text-primary-900 mb-4">ابحث عن أقرب فرع لك</h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        مع شبكة واسعة عبر ليبيا، حدد موقع أقرب فرع لك لخدمات صرف العملات المريحة.
+                    </p>
+                    <button class="bg-white border-2 border-primary-600 text-primary-600 px-8 py-3 rounded-lg font-semibold hover:bg-primary-600 hover:text-white transition-colors">
+                        محدد الفروع
+                    </button>
+                </div>
+                
+                <!-- Libya Map -->
+                <div class="flex-1 flex justify-end">
+                    <img src="img/contact/ly.svg" alt="خريطة ليبيا" class="w-[500px] h-auto opacity-60">
+                </div>
+            </div>
+            
+            <!-- Branches Section -->
+            <div class="text-center mb-8" style="margin-top: 30px;">
+                <h3 class="text-2xl font-bold text-primary-900">الفروع القريبة منك</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 branches-grid">
+                <!-- Branch 1 - Tripoli Central -->
+                <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow branch-card animate-fade-in-up" style="background-color: rgb(245 245 245 / 44%); animation-delay: 0.1s;" dir="rtl">
+                    <div class="flex items-center justify-start gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: rgb(245 158 11);">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900">فرع مصراتة</h4>
+                    </div>
+                    <div class="space-y-3 text-right">
+                        <p class="text-sm text-gray-600 leading-relaxed">طريق السوق، المنطقة التجارية، مصراتة، ليبيا</p>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>3456789 51 218+</span>
+                        </div>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>misrata@yassin.ly</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Branch 2 - Benghazi -->
+                <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow branch-card" style="background-color: rgb(245 245 245 / 44%);" dir="rtl">
+                    <div class="flex items-center justify-start gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: rgb(245 158 11);">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900">فرع بنغازي</h4>
+                    </div>
+                    <div class="space-y-3 text-right">
+                        <p class="text-sm text-gray-600 leading-relaxed">شارع جمال عبد الناصر، مركز المدينة التجاري، وسط المدينة، بنغازي، ليبيا</p>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>2345678 61 218+</span>
+                        </div>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>benghazi@yassin.ly</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Branch 3 - Tripoli Central -->
+                <div class="p-4 rounded-xl border-2 border-gray-200 hover:shadow-lg transition-shadow branch-card" style="background-color: rgb(245 245 245 / 44%);" dir="rtl">
+                    <div class="flex items-center justify-start gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: rgb(245 158 11);">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2-2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900">فرع طرابلس المركزي</h4>
+                    </div>
+                    <div class="space-y-3 text-right">
+                        <p class="text-sm text-gray-600 leading-relaxed">الشارع الرئيسي، المنطقة التجارية، طرابلس، ليبيا</p>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>1234567 21 218+</span>
+                        </div>
+                        <div class="flex items-center justify-start gap-2 text-blue-600 font-medium">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>tripolicentral@yassin.ly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer dir="rtl" class="bg-[rgb(17_24_39)] text-white pt-16 pb-8 relative">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Top Section -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12 text-right">
+
+            <!-- Column 1: Logo & Address (يمين الشاشة) -->
+            <div class="space-y-4 md:order-1">
+                <div class="flex items-center justify-start gap-2 text-xl font-bold">
+                    <span class="text-gold-500">◆</span>
+                    <span>شركة الحلول المالية</span>
+                </div>
+
+                <p class="text-gray-300 leading-relaxed">
+                    المكتب الرئيسي<br>
+                    المركز التجاري،<br>
+                    المنطقة المالية،<br>
+                    طرابلس، ليبيا
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex gap-3 pt-2">
+                    <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-700 hover:bg-gray-600">in</a>
+                    <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-700 hover:bg-gray-600">▶</a>
+                    <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-700 hover:bg-gray-600">P</a>
+                    <a href="#" class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-700 hover:bg-gray-600">X</a>
+                </div>
+            </div>
+
+            <!-- Column 2: Policies -->
+            <div class="md:order-2">
+                <h3 class="text-lg font-semibold mb-4">السياسات والحوكمة</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="#" class="hover:text-white">سياسة الخصوصية</a></li>
+                    <li><a href="#" class="hover:text-white">شروط الخدمة</a></li>
+                    <li><a href="#" class="hover:text-white">الامتثال</a></li>
+                    <li><a href="#" class="hover:text-white">الحوكمة</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact -->
+            <div class="md:order-3">
+                <h3 class="text-lg font-semibold mb-4">تواصل معنا</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="#" class="hover:text-white">دعم العملاء</a></li>
+                    <li><a href="#" class="hover:text-white">الاستشارات</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: About -->
+            <div class="md:order-4">
+                <h3 class="text-lg font-semibold mb-4">من نحن</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="#" class="hover:text-white">رؤيتنا</a></li>
+                    <li><a href="#" class="hover:text-white">رسالتنا</a></li>
+                    <li><a href="#" class="hover:text-white">خدماتنا</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+            <p class="mb-2">
+                المحتوى المعروض لأغراض تعريفية فقط ولا يُعد عرضًا لمزاولة أي نشاط مالي مرخّص.
+            </p>
+            <p>
+                © جميع الحقوق محفوظة – اسم الشركة – 2025
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        class="absolute bottom-6 right-6 w-10 h-10 rounded-full bg-gray-700 hover:bg-gray-600 flex items-center justify-center text-white"
+        aria-label="Scroll to top"
+    >
+        ↑
+    </button>
+</footer>
+
+
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+</body>
+
+</html>
